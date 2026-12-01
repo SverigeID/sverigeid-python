@@ -1,7 +1,7 @@
 [project]
 name = "sverigeid"
-version = "0.0.1"
-description = "SverigeID client library (under development)"
+version = "0.0.2"
+description = "Unofficial SverigeID client library (under development). Not affiliated with or endorsed by Polismyndigheten (the Swedish Police Authority)."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.9"
